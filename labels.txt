@@ -1,0 +1,5 @@
+0 Fuego
+1 Agua
+2 Planta
+3 Electrico
+4 Dragon
